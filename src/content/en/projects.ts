@@ -50,6 +50,23 @@ export const PROJECTS: IProject[] = [
     ],
   },
   {
+    id: 'djrodo',
+    name: 'DJRODO',
+    description:
+      'Private Discord music bot that plays YouTube audio, with a web panel to watch and control the queue live. Slash commands, a button panel inside Discord and role-restricted control. The public panel has no server of its own: the bot runs on a PC and talks to the page through Firestore used as a mailbox (the bot publishes its state and validates every command the page leaves). Discord login (implicit OAuth): the bot checks that you are a member with the right role, issues its own 30-day session of which it only stores the hash, and re-checks the role on every command, with global and per-user rate limits. Firestore rules that block listing, editing or deleting from the browser and restrict the allowed actions, strict CSP headers on Firebase Hosting, an activity log visible to everyone, search suggestions while typing and drag-and-drop queue reordering. Built with Node.js, discord.js, yt-dlp and ffmpeg, with a plain HTML, CSS and JavaScript interface.',
+    image: '/projects/djrodo.png',
+    deployUrl: 'https://djrodo-panel.web.app/',
+    technologies: [
+      'Node.js',
+      'discord.js',
+      'Firebase',
+      'Firestore',
+      'OAuth2',
+      'yt-dlp',
+      'JavaScript',
+    ],
+  },
+  {
     id: 'mymudae',
     name: 'MyMudae',
     description:
