@@ -69,14 +69,16 @@ export const ProjectCard = async ({ project }: IProjectCardProps) => {
               {t('demo')}
             </LinkButton>
           )}
-          <LinkButton
-            href={project.repoUrl}
-            variant="secondary"
-            ariaLabel={t('codeAria', { name: project.name })}
-          >
-            <GithubIcon size={14} />
-            {t('code')}
-          </LinkButton>
+          {project.repoUrl && (
+            <LinkButton
+              href={project.repoUrl}
+              variant="secondary"
+              ariaLabel={t('codeAria', { name: project.name })}
+            >
+              <GithubIcon size={14} />
+              {t('code')}
+            </LinkButton>
+          )}
           {project.backendRepoUrl && (
             <LinkButton
               href={project.backendRepoUrl}
